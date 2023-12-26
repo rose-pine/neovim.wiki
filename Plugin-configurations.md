@@ -9,6 +9,7 @@
     require('bufferline').setup({ highlights = highlights })
   end
 }
+```
 
 ## lualine.nvim
 
