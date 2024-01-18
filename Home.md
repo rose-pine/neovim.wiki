@@ -51,7 +51,7 @@
   })
   ```
 
-- _**[mini.indentscope](https://github.com/echasnovski/mini.indentscope)**_
+- _**[mini.nvim](https://github.com/echasnovski/mini.nvim)**_
 - _**[modes.nvim](https://github.com/mvllow/modes.nvim)**_
 - _**[neogit](https://github.com/TimUntersberger/neogit)**_
 - _**[neorg](https://github.com/nvim-neorg/neorg)**_
