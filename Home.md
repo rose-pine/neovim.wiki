@@ -1,6 +1,6 @@
 ## Supported plugins
 
-> This list may be out of date. If you experience a plugin that is unsupported or could be improved, please create an issue.
+> Information may be out of date—anyone is welcome to modify this list. If you experience a plugin that is unsupported or could be improved, please create a pull request.
 
 - _**[barbar.nvim](https://github.com/romgrk/barbar.nvim)**_
 - _**[bufferline.nvim](https://github.com/akinsho/bufferline.nvim)**_
