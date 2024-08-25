@@ -24,9 +24,9 @@ require("rose-pine").setup({
 
 ## Leafy search
 
-![Leaf coloured search highlights on Rosé Pine](https://github.com/user-attachments/assets/e62f669a-0da8-4711-bb88-9c799eb16125)
+<img width="64" alt="Leaf coloured search highlights on Rosé Pine" src="https://github.com/user-attachments/assets/e62f669a-0da8-4711-bb88-9c799eb16125">
 
-![Leaf coloured search highlights on Rosé Pine Dawn](https://github.com/user-attachments/assets/8aad67ae-afc0-432a-ac15-193dfcaa8f53)
+<img width="64" alt="Leaf coloured search highlights on Rosé Pine Dawn" src="https://github.com/user-attachments/assets/8aad67ae-afc0-432a-ac15-193dfcaa8f53">
 
 ```lua
 require("rose-pine").setup({
@@ -35,7 +35,6 @@ require("rose-pine").setup({
 		Search = { fg = "text", bg = "leaf", blend = 20, inherit = false },
 	},
 })
-
 ```
 
 ## Transparent telescope.nvim
