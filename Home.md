@@ -81,7 +81,7 @@ local highlights = require("rose-pine.plugins.galaxyline")
 	config = function()
         require("obsidian").setup({
 			ui = {
-                hl_groups = require("rose-pine.plugins.obsidian")
+                           hl_groups = require("rose-pine.plugins.obsidian")
 			}
 		})
 	end
