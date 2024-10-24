@@ -25,6 +25,7 @@
 - **[nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua)**
 - **[nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)**
 - **[noice.nvim](https://github.com/folke/noice.nvim)**
+- **[obsidian.nvim](https://github.com/epwalsh/obsidian.nvim)**
 - **[pounce.nvim](https://github.com/rlane/pounce.nvim)**
 - **[telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)**
 - **[vim.lsp.buf.document_highlight()](https://neovim.io/doc/user/lsp.html#lsp-highlight)**
@@ -71,6 +72,22 @@ local highlights = require("rose-pine.plugins.galaxyline")
 	end
 }
 ```
+
+**[obsidian.nvim](https://github.com/epwalsh/obsidian.nvim)**
+
+```lua
+{
+	"epwalsh/obsidian.nvim",
+	config = function()
+        require("obsidian").setup({
+			ui = {
+                hl_groups = require("rose-pine.plugins.obsidian")
+			}
+		})
+	end
+}
+```
+
 
 **[toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim)**
 
